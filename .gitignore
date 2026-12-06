@@ -1,0 +1,3 @@
+*.class
+.local-copilot/
+.copilot-response.txt
